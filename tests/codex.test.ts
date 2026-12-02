@@ -155,7 +155,7 @@ function fakeBridge(on: On, stored: Record<string, unknown> = {}, files: Record<
         return {
           data: [
             { id: 'gpt-6-luna', supportedReasoningEfforts: EFFORTS.map(reasoningEffort => ({ reasoningEffort })) },
-            { id: 'gpt-6.1-sol', supportedReasoningEfforts: [...EFFORTS, 'ultra'].map(reasoningEffort => ({ reasoningEffort })) },
+            { id: 'gpt-6.2-sol', supportedReasoningEfforts: [...EFFORTS, 'ultra'].map(reasoningEffort => ({ reasoningEffort })) },
           ],
           nextCursor: null,
         }
@@ -321,7 +321,7 @@ test('registers one native agent type per Codex model, with codex_await and Send
   for (const spec of codexSpecs) {
     expect(spec).toMatchObject({ tools: ['mcp__codex__codex_await', 'SendMessage', 'SubagentHandback'], background: true, omitClaudeMd: true })
   }
-  expect(codexSpecs.map(spec => spec.model)).toEqual(['gpt-6-luna', 'gpt-6.1-sol', 'gpt-6-astra', 'gpt-5.6-terra'])
+  expect(codexSpecs.map(spec => spec.model)).toEqual(['gpt-6-luna', 'gpt-6.2-sol', 'gpt-6.2-astra', 'gpt-5.6-terra'])
   const luna = String(fake.registeredAgents[0]?.description)
   expect(luna).toContain('gpt-6-luna')
   expect(luna).toContain('gpt-6-luna, effort medium.')
@@ -681,7 +681,7 @@ test('effort: per-model built-ins (luna max, others high) under header > project
   expect(descriptions[0]).toMatch(/^For simple mechanical work and searches/)
   expect(descriptions[0]).toContain('gpt-6-luna, effort max.')
   expect(descriptions[1]).toMatch(/^Default Codex agent for normal tasks/)
-  expect(descriptions[1]).toContain('gpt-6.1-sol, effort high.')
+  expect(descriptions[1]).toContain('gpt-6.2-sol, effort high.')
   expect(descriptions[2]).toMatch(/^Use ONLY when the user explicitly asks for astra/)
   expect(descriptions[3]).toMatch(/^Use ONLY when the user explicitly asks for terra/)
   // No effort set anywhere: each model's own.

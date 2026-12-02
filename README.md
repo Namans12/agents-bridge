@@ -20,9 +20,9 @@ This repository is a Claude Code plugin (`codex@codex-full-access`) packaged as 
 
 | Agent (use this name in prompts) | Backend | Notes |
 | --- | --- | --- |
-| `codex:sol` | Codex `gpt-6.1-sol` | Default Codex agent: implementation, debugging, review. Effort high. |
+| `codex:sol` | Codex `gpt-6.2-sol` | Default Codex agent: implementation, debugging, review. Effort high. |
 | `codex:luna` | Codex `gpt-6-luna` | Cheap and fast for mechanical work. Effort max. |
-| `codex:astra` | Codex `gpt-6-astra` | Only when you ask for it. Effort high. |
+| `codex:astra` | Codex `gpt-6.2-astra` | Only when you ask for it. Effort high. |
 | `codex:terra` | Codex `gpt-5.6-terra` | Only when you ask for it. Effort high. |
 | `codex:antigravity-gemini` | Antigravity via `agy acp` | Picks an advertised Gemini model. |
 | `codex:antigravity-default` | Antigravity via `agy acp` | Keeps your account's default model. |

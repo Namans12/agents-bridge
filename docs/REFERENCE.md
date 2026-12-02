@@ -770,9 +770,9 @@ The Windows daemon directory is `<os.tmpdir()>\cxb-<sanitized-user>\<session-key
 
 | Agent | Model | Default effort |
 | --- | --- | --- |
-| `codex:sol` | `gpt-6.1-sol` | high |
+| `codex:sol` | `gpt-6.2-sol` | high |
 | `codex:luna` | `gpt-6-luna` | max |
-| `codex:astra` | `gpt-6-astra` | high |
+| `codex:astra` | `gpt-6.2-astra` | high |
 | `codex:terra` | `gpt-5.6-terra` | high |
 
 Use an `effort:` header to override effort for one task. Otherwise the nearest `.claude/codex.json` effort wins over the plugin's `defaultEffort`, followed by the per-model default. Model and effort availability are checked through Codex's `model/list`.

@@ -35,8 +35,8 @@ export const sessionStoreKey = (sessionId: string): string => `agents:${sessionI
 
 export const MODEL_ALIASES: Record<string, string> = {
   luna: 'gpt-6-luna',
-  sol: 'gpt-6.1-sol',
-  astra: 'gpt-6-astra',
+  sol: 'gpt-6.2-sol',
+  astra: 'gpt-6.2-astra',
   terra: 'gpt-5.6-terra',
 }
 
